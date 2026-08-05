@@ -1,4 +1,4 @@
-# Hi, I'm Hiyamoni 👋
+# Hi, I'm Mia 👋
 
 I'm a passionate **Python Developer** dedicated to building scalable, efficient, and elegant solutions through code.
 
@@ -33,7 +33,7 @@ I'm a passionate **Python Developer** dedicated to building scalable, efficient,
 
 ## 📫 Get In Touch
 
-- GitHub: [@hiyamoni4820](https://github.com/hiyamoni4820)
+- GitHub: [@hiyamoni4820](https://github.com/Mia0k)
 - Feel free to reach out for collaborations or discussions!
 
 ---
